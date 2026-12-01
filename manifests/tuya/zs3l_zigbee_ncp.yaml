@@ -1,3 +1,4 @@
+# SKYMICS build trigger
 name: ZS3L Zigbee
 device: EFR32MG21A020F768IM32
 base_project: src/zigbee_ncp
